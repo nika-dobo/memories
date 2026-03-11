@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap");
+:root {
+  --a-teg-size: 1.25rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: sans-serif;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: url(img/Gemini_Generated_Image_gamzwrgamzwrgamz.png);
+  background-size: cover;
+}
+
+header {
+  width: 85%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+header .title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  font-family: "Nanum Pen Script", cursive;
+}
+
+.navigation {
+  display: flex;
+  gap: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.navigation nav {
+  display: flex;
+  gap: 50px;
+}
+
+.navigation nav a {
+  font-size: var(--a-teg-size);
+  text-decoration: none;
+}
+
+.navigation nav a:hover {
+  text-decoration: underline;
+}
+
+.custom-select {
+  position: relative;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+}
+
+.custom-select img {
+  width: 30px;
+  border-radius: 3px;
+  height: auto;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.select-selected {
+  background-color: #d8cbc3;
+  padding: 10px;
+  border: none;
+  border-radius: 4px 4px 0px 0px;
+  display: flex;
+  align-items: center;
+}
+
+.select-selected:hover {
+  background-color: #ceb09d;
+  transition: 0.4s all;
+}
+
+.select-items {
+  position: absolute;
+  background-color: #d8cbc3;
+  border: 1px solid #ccc;
+  border-top: none;
+  z-index: 99;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.select-items div {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.select-items div:hover {
+  background-color: #d8cbc3;
+  transition: 0.4s all;
+}
+
+.select-hide {
+  display: none;
+}
